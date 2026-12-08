@@ -1,0 +1,55 @@
+/* ==========================================================================
+   BRAND IDENTITY DESIGN TOKENS
+   Strict Brand Palette: Primary Blue (#00ADD7), White (#FFFFFF),
+   Limited Secondary Accent (#C0B3B1).
+   ========================================================================== */
+
+:root {
+  /* Typography Hierarchy */
+  --font-aquatico: "Aquatico", "Josefin Sans", sans-serif;
+  --font-good-space: "Good Space", "Aquatico", "Josefin Sans", sans-serif;
+  --font-body: "Josefin Sans", sans-serif;
+  --font-detail: "Montserrat", sans-serif;
+
+  /* Strict Brand Colours */
+  --color-primary: #00add7;
+  --color-primary-rgb: 0, 173, 215;
+  --color-primary-tint: rgba(0, 173, 215, 0.08);
+  --color-primary-tint-strong: rgba(0, 173, 215, 0.16);
+  --color-primary-deep: #0086a8;
+  --color-white: #ffffff;
+  --color-secondary: #c0b3b1;
+  --color-secondary-tint: rgba(192, 179, 177, 0.14);
+  --color-secondary-hairline: rgba(192, 179, 177, 0.42);
+
+  /* Functional Text Ink & Photographic Overlays (strictly neutral monochrome) */
+  --color-ink: #102026;
+  --color-ink-muted: #455961;
+  --color-surface-subtle: #f8fbfc;
+  --overlay-hero: linear-gradient(
+    to bottom,
+    rgba(16, 32, 38, 0.45) 0%,
+    rgba(16, 32, 38, 0.25) 45%,
+    rgba(16, 32, 38, 0.72) 100%
+  );
+  --overlay-editorial: linear-gradient(
+    to top,
+    rgba(16, 32, 38, 0.82) 0%,
+    rgba(16, 32, 38, 0.34) 48%,
+    rgba(16, 32, 38, 0.04) 100%
+  );
+
+  /* Layout & Spacing */
+  --max-width: 1400px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --nav-height: 82px;
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 220ms;
+  --duration-medium: 420ms;
+  --duration-slow: 720ms;
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Replaceable wildlife photograph placeholder">
+  <rect width="1200" height="800" fill="#00ADD7" opacity="0.1"/>
+  <rect x="24" y="24" width="1152" height="752" fill="none" stroke="#00ADD7" stroke-width="2" stroke-dasharray="10 8" opacity="0.5"/>
+  <text x="600" y="385" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="22" font-weight="600" letter-spacing="4" fill="#00ADD7">PHOTOGRAPH PLACEHOLDER</text>
+  <text x="600" y="425" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="14" letter-spacing="2" fill="#C0B3B1">REPLACE ASSET FILE IN /public/assets/images/</text>
+</svg>

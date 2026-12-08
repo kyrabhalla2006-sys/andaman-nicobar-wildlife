@@ -1,0 +1,111 @@
+/* ==========================================================================
+   CENTRALISED FONT ASSET CONFIGURATION
+   Place supplied font files in /public/assets/fonts/{FontName}/
+   Local files take top priority; fallback webfonts render until supplied.
+   ========================================================================== */
+
+/* AQUATICO — Primary Branded Display Headings */
+@font-face {
+  font-family: "Aquatico";
+  src:
+    local("Aquatico"),
+    local("Aquatico Regular"),
+    url("../../public/assets/fonts/Aquatico/Aquatico-Regular.woff2") format("woff2"),
+    url("../../public/assets/fonts/Aquatico/Aquatico-Regular.woff") format("woff"),
+    url("../../public/assets/fonts/Aquatico/Aquatico-Regular.otf") format("opentype"),
+    url("../../public/assets/fonts/Aquatico/Aquatico-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* GOOD SPACE — Major Branded Headers & Logo-Related Display Typography */
+@font-face {
+  font-family: "Good Space";
+  src:
+    local("Good Space"),
+    local("GoodSpace"),
+    url("../../public/assets/fonts/Good-Space/GoodSpace-Regular.woff2") format("woff2"),
+    url("../../public/assets/fonts/Good-Space/GoodSpace-Regular.woff") format("woff"),
+    url("../../public/assets/fonts/Good-Space/GoodSpace-Regular.otf") format("opentype"),
+    url("../../public/assets/fonts/Good-Space/GoodSpace-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* JOSEFIN SANS — Primary Body Copy, Navigation & Interface Text */
+@font-face {
+  font-family: "Josefin Sans";
+  src:
+    local("Josefin Sans Light"),
+    url("../../public/assets/fonts/Josefin-Sans/JosefinSans-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Josefin Sans";
+  src:
+    local("Josefin Sans Regular"),
+    url("../../public/assets/fonts/Josefin-Sans/JosefinSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Josefin Sans";
+  src:
+    local("Josefin Sans SemiBold"),
+    url("../../public/assets/fonts/Josefin-Sans/JosefinSans-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Josefin Sans";
+  src:
+    local("Josefin Sans Bold"),
+    url("../../public/assets/fonts/Josefin-Sans/JosefinSans-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* MONTSERRAT — Fine Detail, Metadata, Scientific Names & Captions */
+@font-face {
+  font-family: "Montserrat";
+  src:
+    local("Montserrat Regular"),
+    url("../../public/assets/fonts/Montserrat/Montserrat-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src:
+    local("Montserrat Medium"),
+    url("../../public/assets/fonts/Montserrat/Montserrat-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src:
+    local("Montserrat SemiBold"),
+    url("../../public/assets/fonts/Montserrat/Montserrat-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src:
+    local("Montserrat Bold"),
+    url("../../public/assets/fonts/Montserrat/Montserrat-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

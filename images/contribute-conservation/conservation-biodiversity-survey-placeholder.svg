@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="ISLAND BIODIVERSITY MONITORING (Ecological Field Surveys)">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00ADD7" stroke-width="0.5" opacity="0.14"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="#F4FAFC"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <rect x="34" y="34" width="1132" height="732" fill="none" stroke="#00ADD7" stroke-width="1.5" opacity="0.45"/>
+  <rect x="46" y="46" width="1108" height="708" fill="none" stroke="#C0B3B1" stroke-width="1" stroke-dasharray="6 5" opacity="0.7"/>
+  <text x="80" y="96" font-family="Montserrat, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#00ADD7">CONSERVATION PHOTOGRAPH SLOT</text>
+  <text x="1120" y="96" text-anchor="end" font-family="Montserrat, sans-serif" font-size="13" font-weight="500" letter-spacing="2" fill="#C0B3B1">FIELD GUIDE PLATE · REPLACEABLE SLOT</text>
+  <g opacity="0.88"><path d="M360 360 Q480 230 650 245 Q730 252 795 220 Q745 280 715 315 Q620 390 455 395 L320 430 L395 370 Z" fill="none" stroke="#00ADD7" stroke-width="2.5"/><path d="M788 223 L848 216 L792 239" fill="none" stroke="#00ADD7" stroke-width="2.2"/><circle cx="748" cy="248" r="5" fill="#00ADD7"/></g>
+  <line x1="220" y1="530" x2="980" y2="530" stroke="#C0B3B1" stroke-width="1" opacity="0.7"/>
+  <text x="600" y="592" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="34" font-weight="600" letter-spacing="5" fill="#102026">ISLAND BIODIVERSITY MONITORING</text>
+  <text x="600" y="632" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="20" font-style="italic" fill="#00ADD7">Ecological Field Surveys</text>
+  <text x="600" y="672" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="14" letter-spacing="2" fill="#455961">Approved Scientific Observation</text>
+  <text x="600" y="722" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="12" letter-spacing="1.5" fill="#C0B3B1">REPLACE ASSET: /assets/images/conservation/biodiversity-survey-placeholder.svg</text>
+</svg>
