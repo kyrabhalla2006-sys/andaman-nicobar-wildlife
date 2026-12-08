@@ -1,0 +1,9 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/((?!images/|logo/|src/|dist/|public/|data/|favicon\\.ico).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
